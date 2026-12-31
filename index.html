@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>學習計分板｜心理師國考題庫</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#61425e;background:radial-gradient(circle at 0 0,#f8efe7 0 125px,transparent 126px),radial-gradient(circle at 100% 100%,#f8efe7 0 170px,transparent 171px),linear-gradient(123deg,#fcfdff,#f5f7ff);min-height:100vh;font:16px/1.6 -apple-system,"PingFang TC",sans-serif}main{width:min(1120px,91%);margin:auto;padding:32px 0 62px}header,nav,.row,.metric,.brand,footer{display:flex;align-items:center;gap:12px}header,footer{justify-content:space-between}.brand{font-size:19px;font-weight:700;color:#61425e;background:white;padding:7px 19px 7px 8px;border-radius:40px;box-shadow:0 4px 17px #313a8820}.brand b{background:linear-gradient(145deg,#61425e,#61425e);color:white;width:36px;text-align:center;border-radius:11px;font-size:23px}button,select,input{font:inherit;color:inherit;border:1px solid #ead8dc;background:white;border-radius:12px;padding:10px 16px;cursor:pointer}button{font-weight:600;transition:.18s}button:hover{transform:translateY(-2px);border-color:#5968ff}nav button{border:none;background:transparent;color:#775e70;padding:8px 14px}nav .on{color:#61425e;background:#f8efe7}.hero{display:flex;align-items:center;justify-content:space-between;padding:30px 0 25px}.art{width:40%;max-height:235px}h1,h2,p{margin:0}h1{font-size:clamp(40px,5vw,72px);letter-spacing:.03em;line-height:1.3;font-weight:850}p,small,footer{color:#775e70}.hero p{margin:10px 0 22px;font-size:17px}.primary{background:linear-gradient(110deg,#61425e,#61425e);color:white;border:none;box-shadow:0 5px 13px #5b57e42e;padding:12px 22px}.row{flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.panel,.metric,dialog{background:white;border-radius:21px;border:1px solid #ead8dc;box-shadow:0 6px 22px #30366d0c,0 2px 5px #15265308;padding:24px}.metric{gap:16px;padding:21px}.metric strong{display:block;font:700 34px/1.25 Arial;color:#61425e}.icon{display:grid;place-items:center;width:52px;height:52px;border-radius:17px;background:var(--bg);color:var(--c);flex:none}.icon svg{width:28px;height:28px}.split{display:grid;grid-template-columns:1.55fr 1fr;gap:20px;margin-top:22px}h2{font-size:21px;margin-bottom:16px}.line{display:grid;grid-template-columns:minmax(145px,1.6fr) 1fr 55px 54px;align-items:center;gap:10px;font-size:14px;padding:9px 0}.line span:last-child,.line span:nth-child(3){text-align:right}.track{height:9px;background:#ead8dc;border-radius:12px;overflow:hidden}.track i{display:block;height:100%;background:linear-gradient(90deg,#61425e,#ffd28b);border-radius:12px}.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;margin:18px 0}.dot{aspect-ratio:1;border-radius:9px;background:#ead8dc;text-align:center;color:#fff;display:grid;place-items:center}.yes{background:#ffd28b}.no{background:#ff7978}.muted{font-size:14px;color:#775e70}.space{justify-content:space-between}.question{max-width:850px;margin:32px auto;padding:clamp(18px,4vw,42px)}.question h2{margin:24px 0;line-height:1.7}.option{width:100%;display:flex;gap:15px;text-align:left;margin:12px 0;align-items:center;padding:15px;font-weight:500}.option b{background:#f8efe7;border-radius:10px;color:#61425e;padding:5px 12px}.correct{background:#fff2d6;border-color:#c2a5b0}.incorrect{background:#fff1f0;border-color:#fa7a72}footer{margin-top:20px;font-size:13px}dialog{width:min(440px,94%);color:inherit}dialog::backdrop{background:#131e4755;backdrop-filter:blur(4px)}label{display:block;margin-bottom:15px}select,input{width:100%}.row label{flex:1}article{border-top:1px solid #ead8dc;padding:16px 0}#error{color:#a34050}button:disabled{cursor:default;transform:none}section{animation:enter .25s ease-out}@keyframes enter{from{opacity:0;transform:translateY(5px)}}@media(max-width:850px){.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.art{width:34%}.metric{padding:14px;gap:8px}.hero p{font-size:14px}}@media(max-width:650px){header{flex-direction:column}.art{display:none}.line{grid-template-columns:1fr 42px 45px;font-size:13px}.line .track{display:none}.metric strong{font-size:26px}.icon{width:34px;height:38px}.grid{gap:10px}.panel{padding:16px}.hero{padding-top:24px}.row{gap:7px}button{padding:9px}.metric small{font-size:12px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+body{background:radial-gradient(ellipse at 86% 19%,#f8efe7,transparent 38%),linear-gradient(125deg,#f8efe7,#f8efe7 60%,#f8efe7);color:#61425e}
+main{padding-top:22px}
+header{border-bottom:1px solid #ead8dc;padding-bottom:18px}
+.brand{background:none;box-shadow:none;color:#61425e;padding:0;letter-spacing:.05em}
+.brand b,.primary{background:linear-gradient(120deg,#61425e,#61425e 62%,#61425e);box-shadow:0 5px 12px #7457bd30,inset 0 1px 2px #ffffff65}
+nav{background:#f8efe7;border-radius:30px;padding:4px;gap:2px}
+nav button{border-radius:30px;font-size:15px;color:#775e70}
+nav .on{background:#fffdf9;color:#61425e;box-shadow:0 2px 6px #39255b18}
+.hero{padding:22px 0 28px;position:relative}
+h1{font-size:clamp(38px,4.6vw,62px);letter-spacing:.06em;color:#61425e}
+.hero p{color:#775e70;margin:9px 0 20px}
+.hero button{border-radius:30px;padding:11px 20px}
+button{border-color:#ead8dc;background:#fffcf9;transition:transform .22s,box-shadow .22s,background .22s}
+button:hover:not(:disabled){transform:translateY(-3px);box-shadow:0 6px 17px #59449221;border-color:#c2a5b0}
+button:active:not(:disabled){transform:scale(.97)}
+.panel,.metric,dialog{border:1px solid #ead8dc;background:#fffdfaeb;box-shadow:0 6px 16px #49326709,0 2px 2px #51317406;border-radius:22px}
+.metric{position:relative;overflow:hidden;padding:20px 22px;gap:18px;transition:.28s}
+.metric:hover{transform:translateY(-4px);box-shadow:0 10px 24px #5b368d18}
+.metric strong{color:#61425e;font-size:35px;letter-spacing:-.04em}
+.metric small{color:#775e70;font-weight:600;letter-spacing:.06em}
+.icon{background:linear-gradient(145deg,#fff,var(--bg));border:1px solid color-mix(in srgb,var(--c) 34%,white);box-shadow:0 4px 0 var(--bg),0 7px 9px #35215c12;border-radius:16px}
+h2{letter-spacing:.04em}.split h2:before{content:"";display:inline-block;width:5px;height:18px;border-radius:5px;background:linear-gradient(#c2a5b0,#ffd28b);vertical-align:-1px;margin-right:10px}
+.line{grid-template-columns:minmax(210px,1.5fr) 1fr 60px 56px;padding:10px 0;border-bottom:1px solid #ead8dc}
+.line:last-child{border:none}.line:hover{color:#61425e}
+.track{background:#ead8dc}.track i{background:linear-gradient(90deg,#c2a5b0,#c2a5b0,#ffd28b);animation:grow .65s ease-out;transform-origin:left}
+.dot{border:1px solid #ead8dc;background:#ead8dc;border-radius:10px}.yes{background:linear-gradient(145deg,#ffd28b,#ffd28b);border-color:#ffd28b}.no{background:linear-gradient(145deg,#ffafa6,#ea706d);border-color:#f08a78}
+.question{box-shadow:0 -9px 0 -3px #ead8dc,0 -18px 0 -7px #c2a5b0,0 14px 35px #34206a12;margin-top:48px}
+.option b{background:#f8efe7;color:#61425e}.option:hover:not(:disabled){background:#ead8dc}
+article{position:sticky;top:18px;background:#fffcf8;border:1px solid #ead8dc;border-radius:16px;margin:18px 0;padding:20px;box-shadow:0 6px 14px #4a216311}article b{color:#61425e}
+.art{width:42%;max-height:220px;display:block}
+#app{animation:appear .45s ease-out}
+@keyframes grow{from{transform:scaleX(0)}}@keyframes appear{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes float{50%{transform:translateY(-5px)}}
+.art .float{animation:float 4s ease-in-out infinite}
+@media(max-width:980px){.split{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:740px){.art{width:30%}.hero button{padding:9px 13px}.hero p{font-size:14px}header{flex-direction:column}.metric{padding:14px;gap:10px}.metric strong{font-size:26px}.line{grid-template-columns:1fr 46px 49px;gap:5px}.line .track{display:none}}
+@media(max-width:590px){.hero{display:block}.hero>div{position:relative;z-index:1}.art{position:absolute;right:-2%;width:25%;top:12px}.hero h1{font-size:clamp(30px,8vw,42px)}.hero p{margin-top:15px}.hero button{font-size:14px;padding:9px 12px}.metric{padding:12px 9px}.icon{width:34px;height:36px}.metric small{letter-spacing:0}.dots{gap:5px}.dot{border-radius:6px}.line{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body{background:linear-gradient(125deg,#f8efe7,#fcf6ed 55%,#f1e3e5)}
+.brand b,.primary{background:#61425e;color:#fffdf2}
+.primary:hover{background:#795574}
+.track i{background:linear-gradient(90deg,#61425e,#c2a5b0 76%,#ffd28b)}
+.yes,.correct{background:#ffedc9;color:#61425e;border-color:#ffd28b}
+.no,.incorrect{background:#f1dce2;color:#803950;border-color:#c2a5b0}
+.dot:not(.yes):not(.no){background:#f6efec;border-color:#ebdfdc}
+nav{background:#eadcdf}nav .on{background:#fffdf4}
+.metric:nth-child(odd) .icon{--bg:#ffdfaa!important}
+.metric:nth-child(even) .icon{--bg:#e6cfd6!important}
+.option:hover:not(:disabled){background:#fff1d8;border-color:#c2a5b0}
+[hidden]{display:none!important}
+.signature{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;color:#61425e;font-size:14px}
+.signature a{display:inline-block;background:#fffaf6;color:#61425e;border:1px solid #ddc9d2;border-radius:32px;padding:5px 12px;margin-left:6px;text-decoration:none}
+.signature a:hover,.tiles button:hover,.picked,button.picked{background:#ffedcc;border-color:#edb562;color:#61425e}
+nav,.filters,.chips{display:flex;flex-wrap:wrap;gap:6px}
+nav{justify-content:center}header{flex-wrap:wrap}
+footer{display:block;text-align:center;line-height:2;margin:34px auto 0;border-top:1px solid #deced3;padding-top:18px;color:#775e70}
+.modes,.shelf{margin-top:24px}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:12px;margin:10px 0}
+.tiles button{text-align:left;padding:17px;background:linear-gradient(115deg,#fffaf5,#f6eaed);border-radius:16px}
+.tiles strong,.tiles small,article small,.ai small{display:block}.tiles strong{font-size:17px;color:#61425e}.tiles small{margin-top:5px;font-weight:400}
+.filters>*{flex:1;min-width:140px;width:auto}.filters button{flex:0 1 85px}
+.chips{margin:18px 0}.chips button{background:#f7edef;border-radius:30px;font-size:13px;padding:5px 10px}
+.shelf article{position:static;line-height:1.9}.shelf p,.ai div{white-space:pre-wrap;overflow-wrap:anywhere}.shelf article small,.ai small{margin:10px 0}
+details,.ai{border-top:1px solid #ead8dc;padding:14px 0;margin-top:12px}summary{cursor:pointer;font-weight:650;color:#61425e}
+.nums{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:16px 0}.nums button{padding:7px 0}.here{outline:2px solid #61425e}.flagged{background:#e6cad3}
+#clock{color:#983c51;font-variant-numeric:tabular-nums}
+@media(max-width:780px){.signature{font-size:12px;flex-wrap:wrap;gap:8px}.signature a{padding:5px 8px;margin:2px}nav button{font-size:13px;padding:7px}header{flex-direction:column}.nums{grid-template-columns:repeat(5,1fr)}footer{font-size:11px}.tiles{grid-template-columns:1fr 1fr}.tiles button{padding:11px}.tiles strong{font-size:15px}}
+main .signature{background:linear-gradient(107deg,#533550,#69445f 68%,#80596c);border-radius:20px;padding:19px 26px;margin-bottom:22px;display:flex;gap:14px;flex-wrap:wrap;box-shadow:0 7px 18px #61425e20}
+.author,.social,main .signature a{display:flex;align-items:center;gap:10px}
+.author b{font-size:31px;letter-spacing:.08em;color:#ffd28b}.author span{color:#fffaf3;font-size:18px;font-weight:600;letter-spacing:.06em}
+main .signature a{font-size:15px;background:#ffd28b;color:#4b3048;font-weight:700;padding:10px 19px;margin:0;border:none;gap:8px}
+main .signature a+a{background:#fff8f1}main .signature a:hover{background:#f1d3de;transform:translateY(-2px)}
+.social svg{width:21px;height:21px}.social b{font:700 21px/1 Arial}
+nav{max-width:100%}.entry{position:static!important;padding:20px 0;overflow-wrap:anywhere}
+#one,#writer{width:min(780px,94vw);max-height:86vh;overflow:auto}
+#writing{display:block;width:100%;height:32vh;font:inherit;line-height:1.85;padding:16px;color:#54344e;border:1px solid #c2a5b0;border-radius:14px;background:#fffbf7;margin:14px 0;resize:vertical}
+.bodytext{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.9}
+.keybox{background:#fff2d6;padding:16px;border-radius:15px;margin-top:14px;line-height:1.8}
+.keybox strong{color:#61425e;font-size:18px}.memo{background:#f5e8ee;color:#61425e}
+.answerpad .option{text-align:left;height:auto;white-space:normal}
+@media(max-width:760px){main .signature{justify-content:center;padding:14px 8px;gap:10px}.author b{font-size:26px}.author span{font-size:16px}main .signature a{font-size:14px;padding:8px 13px}.social{gap:8px}main nav button{padding:7px 10px}}
+nav{flex-wrap:wrap;justify-content:center}header{gap:14px}main .signature .social a{min-height:44px}
+dialog::backdrop{background:#39263866}#one,#writer{padding:clamp(16px,3vw,30px);border-radius:22px;background:#fffcf7;border:1px solid #eadae1;color:#523650}
+.answerpad .option b{flex:none}.answerpad .option:disabled{opacity:1}.answerpad .option.correct{background:#ffedc9;color:#61425e;border:2px solid #d6a44c}.answerpad .option.incorrect{background:#fae2e8;border-color:#b56875}
+.entry .row{flex-wrap:wrap}.entry small{overflow-wrap:anywhere}
+@media(max-width:980px){header{justify-content:center}nav{border-radius:18px}}
+footer a{color:inherit;text-underline-offset:3px}footer small{display:block;margin-top:8px;letter-spacing:.04em}footer a{color:inherit;text-underline-offset:3px}footer small{display:block;margin-top:8px;letter-spacing:.04em}#welcome{width:min(490px,94vw);max-height:90vh;overflow:auto;padding:0;border:0;background:#fffaf4;color:#61425e;border-radius:24px;box-shadow:0 16px 60px #46263e35}
+#welcome::backdrop{background:#37203470;backdrop-filter:blur(5px)}
+#welcome .intro{background:linear-gradient(115deg,#54314f,#774f68);color:#fffbf5;padding:25px 26px 22px}
+#welcome h2{margin:6px 0;font-size:clamp(22px,4vw,28px);line-height:1.35}
+#welcome .intro b{color:#ffd28b;letter-spacing:.06em;font-size:14px}
+#welcome .intro p{margin:0;color:#fff5ec;font-size:15px}
+#welcome .tips{padding:12px 24px 22px}
+#welcome .tip{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid #ecdedc;line-height:1.55;font-size:15px}
+#welcome .tip span{flex:none;width:38px;height:38px;display:grid;place-items:center;background:#ffedcb;border-radius:13px;font-size:22px}
+#welcome .tip:nth-child(2) span{background:#efdee6}
+#welcome .tip strong{display:block;font-size:16px}
+#welcome .row{margin-top:18px;justify-content:flex-end}
+#welcome small{display:block;margin-top:14px;color:#745d70}
+</style>
+<main>
+<div class="signature"><div class="author"><b>林俐</b><span>諮商心理師製作</span></div><div class="social"><a href="https://www.instagram.com/outsidertalk/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>Instagram ↗</a><a href="https://www.threads.com/@outsidertalk" target="_blank" rel="noopener noreferrer"><b>@</b> Threads ↗</a></div></div><header><div class="brand"><b>✧</b>心理師國考題庫</div><nav><button onclick="go('home')">計分板</button><button onclick="go('quiz')">練習室</button><button onclick="go('wrong')">錯題本</button><button onclick="go('essay')">申論專區</button><button onclick="go('search')">考題搜尋</button><button onclick="go('generated')">AI 練習題</button><button onclick="go('notes')">筆記專區</button><button type="button" onclick="$('welcomeStart').hidden=!!(s?.left||s?.exam);$('welcome').showModal()">使用說明</button></nav></header>
+<p id="error" role="alert"></p><div id="app"></div>
+<footer>
+<div>歷屆試題與標準答案來源：<a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx" target="_blank" rel="noopener noreferrer">考選部</a>。答案如有更正，以考選部最新公告為準。</div>
+<div>申論題架構參考之原創內容，版權屬【林俐諮商心理師】所有。</div>
+<div>AI 練習題、解析與申論提示僅供學習參考，非官方解答。</div>
+<small>linli-CLtests · 公開測試版 v0.1.0-beta.4</small>
+</footer>
+</main>
+<template id="art"><svg class="art" viewBox="0 0 440 224" aria-hidden="true">
+<defs>
+<linearGradient id="vio" x2="1" y2="1"><stop stop-color="#ead8dc"/><stop offset=".5" stop-color="#c2a5b0"/><stop offset="1" stop-color="#61425e"/></linearGradient>
+<linearGradient id="paper" x2="1" y2=".7"><stop stop-color="#fffffe"/><stop offset=".72" stop-color="#ead8dc"/><stop offset="1" stop-color="#c2a5b0"/></linearGradient>
+<linearGradient id="sky" x2=".7" y2="1"><stop stop-color="#ead8dc"/><stop offset=".55" stop-color="#c2a5b0"/><stop offset="1" stop-color="#ffd28b"/></linearGradient>
+<filter id="sh" x="-50%" y="-60%" width="220%" height="250%"><feDropShadow dx="3" dy="9" stdDeviation="6" flood-color="#61425e" flood-opacity=".2"/></filter>
+</defs>
+<ellipse cx="224" cy="191" rx="152" ry="15" fill="#ead8dc" opacity=".5"/>
+<ellipse cx="219" cy="125" rx="197" ry="62" transform="rotate(-12 219 125)" fill="none" stroke="#c2a5b0" stroke-dasharray="5 6"/>
+<g filter="url(#sh)" stroke="#61425e" stroke-linejoin="round">
+<g transform="translate(203 105) rotate(11)"><rect x="-103" y="-68" width="212" height="142" rx="14" fill="url(#sky)"/></g>
+<g transform="translate(202 112) rotate(-8)"><rect x="-105" y="-63" width="213" height="142" rx="14" fill="url(#vio)"/></g>
+<rect x="101" y="43" width="218" height="147" rx="15" fill="url(#paper)"/>
+<rect x="100" y="39" width="218" height="146" rx="15" fill="#fffdfb"/>
+<path d="M101 66H317" stroke="#ead8dc"/>
+<g fill="#c2a5b0" stroke="none"><circle cx="118" cy="53" r="4"/><circle cx="131" cy="53" r="4" fill="#ffd28b"/><circle cx="144" cy="53" r="4" fill="#ead8dc"/></g>
+<circle cx="158" cy="124" r="34" stroke="#ead8dc" stroke-width="12" fill="none"/>
+<circle cx="158" cy="124" r="34" stroke="url(#vio)" stroke-width="12" fill="none" stroke-dasharray="160 220" stroke-linecap="round" transform="rotate(-90 158 124)"/>
+<path d="M146 124l8 8 16-18" fill="none" stroke="#61425e" stroke-width="5" stroke-linecap="round"/>
+<g stroke-linecap="round" stroke-width="9"><path d="M220 95H284" stroke="#c2a5b0"/><path d="M220 116H264" stroke="#ffd28b"/><path d="M220 137H280" stroke="#ead8dc"/><path d="M220 158H247" stroke="#ffd28b"/></g>
+</g>
+<g class="float"><g transform="translate(44 93) rotate(-12)" filter="url(#sh)"><rect width="70" height="87" rx="13" fill="url(#sky)" stroke="#c2a5b0"/><rect x="6" y="5" width="58" height="74" rx="10" fill="#fffaf5" stroke="#c2a5b0"/><path d="M18 22H49M18 34H41M18 46H47" stroke="#c2a5b0" stroke-width="5" stroke-linecap="round"/><path d="M42 5h13v24l-6-6-7 6" fill="#c2a5b0"/></g>
+<g transform="translate(309 78) rotate(12)" filter="url(#sh)"><rect width="83" height="82" rx="21" fill="url(#vio)" stroke="#61425e"/><path d="M26 18H57V32Q57 49 41 49T26 32ZM26 23H16Q16 39 27 39M57 23H67Q67 39 56 39M41 49V62M32 62H51" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+<path d="M68 23q0 18-18 18 18 0 18 18 0-18 18-18-18 0-18-18M360 158q0 16-16 16 16 0 16 16 0-16 16-16-16 0-16-16" fill="#c2a5b0"/><circle cx="387" cy="53" r="7" fill="#ffd28b"/><circle cx="89" cy="207" r="5" fill="#efab95"/></svg></template>
+<dialog id="confirmExam"><h2>交卷前檢查</h2><div id="summary"></div><div class="row"><button onclick="$('confirmExam').close()">返回檢查</button><button class="primary" onclick="finish()">確認交卷</button></div></dialog><dialog id="one"><div class="row space"><b>題目複習</b><button onclick="$('one').close()">關閉 ×</button></div><div id="oneBody"></div></dialog>
+<dialog id="writer"><h2 id="editTitle"></h2><p id="editQuestion" style="max-height:22vh;overflow:auto"></p><textarea id="writing" maxlength="20000" aria-label="編輯內容" placeholder="寫下你的想法、易混淆的概念或作答架構…"></textarea><small id="saveMsg"></small><div class="row space"><button id="removeNote" onclick="storeWriting(true)">刪除</button><button onclick="if($('writing').value===initialText||confirm('放棄尚未儲存的內容？'))$('writer').close()">取消</button><button class="primary" onclick="storeWriting()">儲存</button></div></dialog><dialog id="welcome" aria-labelledby="welcomeTitle">
+ <div class="intro">
+  <b>林俐 諮商心理師製作</b>
+  <h2 id="welcomeTitle">歡迎來到心理師國考題庫！</h2>
+  <p>第一次來？先挑一科，從 5 題開始吧。</p>
+ </div>
+ <div class="tips">
+  <div class="tip"><span aria-hidden="true">✧</span><div><strong>挑一科練習</strong>在計分板點科目名稱，選年份和題數。想計時就到練習室選「單科限時模考」。</div></div>
+  <div class="tip"><span aria-hidden="true">⌕</span><div><strong>查考題、看答案</strong>在「考題搜尋」輸入關鍵字，直接作答或看答案。先看答案再試答不計分。</div></div>
+  <div class="tip"><span aria-hidden="true">✎</span><div><strong>留下自己的複習重點</strong>答錯的題目會進錯題本。點「寫筆記」記下想法，之後到筆記專區就能找到。</div></div>
+  <small>進度和筆記存在這台電腦。隨時可從上方「使用說明」再看一次。</small>
+  <div class="row"><button onclick="$('welcome').close()">先看計分板</button><button class="primary" onclick="$('welcome').close();settings('start')" id="welcomeStart">選科練習 →</button></div>
+ </div>
+</dialog>
+<dialog id="setup"><form id="form"><h2 id="title"></h2><label>科目<select name="subject" id="subjects"></select></label><div class="row"><label>起始年度<select name="low" id="low"></select></label><label>結束年度<select name="high" id="high"></select></label></div><label>題數<input type="number" name="n" min="1" max="2129" required value="5"></label><div id="custom"></div><p id="hint"></p><div class="row space"><button type="button" onclick="setup.close()">取消</button><button class="primary">開始練習</button></div></form></dialog>
+<script>
+const $=id=>document.getElementById(id)
+const app=$('app'), setup=$('setup'), form=$('form')
+let s,page='home',feedback=null,mode='start',busy=false
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const pct=(a,b)=>b?Math.round(100*a/b)+'%':'—'
+async function api(data){
+ const res=await fetch('state',data?{method:'POST',body:JSON.stringify(data)}:{})
+ const value=await res.json()
+ if(!res.ok)throw Error(value.error)
+ return value
+}
+const icons=['M4 4H20V20H4ZM8 9H16M8 14H13','M4 12L10 18L21 6','M12 3A9 9 0 1 0 12 21A9 9 0 1 0 12 3M8 16L16 8M9 8H9.1M15 16H15.1','M5 3H19V9Q19 16 12 16T5 9ZM5 6H2Q2 12 6 12M19 6H22Q22 12 18 12M12 16V21M8 21H16']
+function metrics(){
+ return '<div class="grid">'+['累計作答','累計答對','累計答對率','最佳連對'].map((label,i)=>`<div class="metric"><div class="icon" style="--bg:${['#f8efe7','#fff2d6','#f8efe7','#fff2d6'][i]};--c:${['#61425e','#61425e','#61425e','#956120'][i]}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="${icons[i]}"/></svg></div><div><small>${label}</small><strong>${[s.attempts,s.right,pct(s.right,s.attempts),s.best][i]}</strong></div></div>`).join('')+'</div>'
+}
+function home(){
+ return `<section class="hero"><div><h1>學習計分板</h1><p>${s.left?'本輪已完成 '+(s.total-s.left)+'／'+s.total+' 題，還有 '+s.left+' 題待作答。':'目前累計答錯 '+(s.attempts-s.right)+' 次，錯題本有 '+s.mistakes+' 題待複習。'}</p><div class="row">${s.left?'<button class="primary" onclick="go(\'quiz\')">繼續練習　→</button>':''}<button class="${s.left?'':'primary'}" onclick="settings('start')">隨機抽考</button><button onclick="go('wrong')">錯題本 · ${s.mistakes}</button></div></div>${$('art').innerHTML}</section>${metrics()}${modes()}
+ <section class="split"><div class="panel"><h2>各科表現</h2><div class="line muted"><span>科目</span><span class="track" style="background:none;height:auto">答對比例</span><span>答對率</span><span>錯題本</span></div>${Object.entries(s.counts).map(([name,[n,h,w]])=>`<div class="line"><button style="padding:3px 0;border:none;text-align:left;background:none" onclick="settings('start','${name}')">${name} ↗</button><div class="track" title="${h} / ${n}"><i style="width:${n?100*h/n:0}%"></i></div><span>${pct(h,n)}</span><span style="color:${w?'#a34050':'#775e70'}">${w} 題</span></div>`).join('')}</div>
+ <div class="panel"><h2>最近 20 次作答</h2><div class="dots">${Array.from({length:20},(_,i)=>i<s.recent.length?'<div class="dot '+(s.recent[i]?'yes">✓':'no">×')+'</div>':'<div class="dot"></div>').join('')}</div><p class="muted">由左至右，從舊到新　<span style="color:#956120">✓ 答對</span>　<span style="color:#a34050">× 答錯</span></p><hr style="border:0;border-top:1px solid #ead8dc;margin:22px 0"><div class="row space"><b>累計答錯 ${s.attempts-s.right} 次</b><button onclick="go('wrong')">待複習 ${s.mistakes} 題 →</button></div></div></section>`
+}
+function quiz(){
+ if(s.exam)return examView()
+ const r=feedback?.r||s.current
+ if(!r)return modes()
+ const a=feedback?.result
+ return `<section class="question panel"><div class="row space"><b>${r.科目}</b><span>第 ${s.total-s.left+(a?0:1)}／${s.total} 題</span></div><div class="track" style="margin:16px 0"><i style="width:${100*(s.total-s.left)/s.total}%"></i></div><p>${r.年份} 年 · ${r.次別} · 原卷第 ${r.題號} 題</p><h2>${esc(r.題幹)}</h2>${memoButton(r.id)}${Object.entries(r.選項).map(([key,v])=>`<button class="option ${a?(key===a.answer?'correct':key===feedback.choice?'incorrect':''):''}" ${a?'disabled':''} onclick="answer('${key}')"><b>${key}</b>${esc(v)}</button>`).join('')}${a?`<div class="row space"><strong>${a.ok?'答對了！':'答錯了，已記入錯題本。'} 正確答案 ${a.answer}</strong><button class="primary" onclick="feedback=null;go(s.left?'quiz':'home')">${s.left?'下一題 →':'回計分板'}</button></div><small>考選部 · ${esc(a.source.at(-1))}</small>${star(r.id)}${aiButton(r.id)}`:''}</section>${metrics()}`
+}
+function render(){
+ if(s.exam&&['generated','essay','search','notes','wrong'].includes(page)){
+ app.innerHTML=`<section class="panel question"><h2>限時考進行中</h2><p>交卷後就能查看筆記、題目與解析。</p><button class="primary" onclick="go('exam')">回到考卷 →</button></section>`
+ return
+ }
+ document.querySelectorAll('nav button').forEach((b,i)=>b.classList.toggle('on',['home','quiz','wrong','essay','search','generated','notes'][i]===page))
+ if(page==='notes'){app.innerHTML=notePage();readNotes();return}
+ if(['essay','search','generated'].includes(page)){
+ app.innerHTML=libraryPage()
+ for(const id of ['sub','year','word'])$(id).onchange=()=>showLibrary(favoriteOnly)
+ $('word').onkeydown=e=>{if(e.key==='Enter')showLibrary(favoriteOnly)}
+ showLibrary();return
+ }
+ if(page==='exam'||page==='report'){app.innerHTML=page==='exam'?examView():reportView();tick();return}
+ app.innerHTML=page==='home'?home():page==='quiz'?quiz():`<section class="panel question"><div class="row space"><h2>錯題本 · ${s.mistakes} 題</h2>${s.mistakes?'<button class="primary" onclick="settings(\'wrong\')">重考錯題</button>':''}</div><p>同一題連續答對兩次就會移出。累計成績會保留每次作答。</p>${s.review.map(x=>`<article><b>${esc(x.id)} · 連對 ${x.streak}/2</b><div>${esc(x.title)}</div>${attemptButton(x.id)}${memoButton(x.id)}</article>`).join('')||'<article>目前沒有待複習的錯題。</article>'}</section>`
+}
+function go(next){
+ if(next==='quiz'&&s.exam)next='exam'
+ const change=()=>{page=next;render();window.scrollTo(0,0)}
+ if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.startViewTransition(change)
+ else change()
+}
+function oldBegin(action){
+ mode=action
+ $('title').textContent=action==='wrong'?'重考錯題':'隨機抽考'
+ $('subjects').innerHTML=['全部',...Object.keys(s.counts)].map(v=>'<option>'+v+'</option>').join('')
+ $('low').innerHTML=$('high').innerHTML=Array.from({length:7},(_,i)=>'<option>'+(108+i)+'</option>').join('')
+ $('high').value=114
+ $('hint').textContent=s.left?'開始後將取代本輪未答題，已作答紀錄會保留。':'可用題數不足時，會抽出所有符合的題目。'
+ setup.showModal()
+}
+form.onsubmit=async e=>{
+ e.preventDefault()
+ if(busy)return
+ busy=true
+ try{indexQ=0;s=await api({action:['exam','quick'].includes(mode)?'exam':mode,mode,...Object.fromEntries(new FormData(form))});feedback=null;setup.close();go(['exam','quick'].includes(mode)?'exam':'quiz')}
+ catch(err){$('hint').textContent=err.message}finally{busy=false}
+}
+async function answer(choice){
+ if(busy||feedback)return
+ busy=true
+ const r=s.current
+ try{s=await api({action:'answer',id:r.id,choice});feedback={r,choice,result:s.result};go('quiz')}
+ catch(err){$('error').textContent=err.message}finally{busy=false}
+}
+const welcomeDialog=$('welcome')
+welcomeDialog.addEventListener('close',async()=>{
+ if(!s||s.welcomeSeen!==false)return
+ try{
+  await api({action:'welcomeSeen'})
+  s.welcomeSeen=true
+ }catch{
+  $('error').textContent='未能保存歡迎設定，下次可能再次顯示。'
+ }
+})
+async function refresh(){
+ if(busy||setup.open||welcomeDialog.open||$('writer').open||$('one').open||document.hidden||$('confirmExam').open)return
+ try{
+ const next=await api()
+ if(!busy&&JSON.stringify(next)!==JSON.stringify(s)){
+ if(s&&s.attempts!==next.attempts)feedback=null
+ if(s?.exam&&!next.exam&&page==='exam')page='report'
+ if(s&&s.current?.id===next.current?.id&&s.attempts===next.attempts&&s.left===next.left&&s.stars.join()===next.stars.join()&&JSON.stringify(s.exam)===JSON.stringify(next.exam)&&JSON.stringify(s.report)===JSON.stringify(next.report))return
+ const firstLoad=!s
+ s=next;render()
+ if(firstLoad&&s.welcomeSeen===false&&!s.exam){
+  $('welcomeStart').hidden=!!s.left
+  welcomeDialog.showModal()
+ }
+ }
+ $('error').textContent=''
+ }catch(e){$('error').textContent='連線中斷，請在 Codex 重新開啟計分板。'}
+}
+let library=[],indexQ=0,offset=0
+const labels={start:'隨機抽考',wrong:'錯題重練',keyword:'關鍵字特訓',fresh:'未做過的題目',stars:'收藏練習',exam:'單科限時模考',quick:'30 秒快答'}
+function modes(){
+ return `<section class="panel modes"><div class="row space"><h2>選擇練習模式</h2>${s.exam?'<button class="primary" onclick="go(\'exam\')">返回限時考 →</button>':''}</div><div class="tiles">${Object.entries(labels).map(([k,v],i)=>`<button onclick="settings('${k}')"><strong>${v}</strong><small>${['跨科或分科 · 10／20／40 題','連對兩次移出錯題本','搜尋題幹與選項','排除已作答題目','從收藏中抽題','歷屆 40 題 · 30／40 分鐘','隨機一題，時間到揭曉'][i]}</small></button>`).join('')}<button onclick="go('essay')"><strong>申論題練習</strong><small>歷屆題目與考點整理</small></button></div>${s.report.length?'<button onclick="go(\'report\')">查看最近一次測驗結果 →</button>':''}</section>`
+}
+const options=arr=>arr.map(x=>'<option>'+esc(x)+'</option>').join('')
+const editions=['108-1','108-2','109-1','109-2',110,111,112,113,114]
+function settings(action,subject='全部'){
+ if(s.exam)return go('exam')
+ oldBegin(action)
+ $('title').textContent=labels[action]
+ $('subjects').value=subject
+ const test=['exam','quick'].includes(action)
+ if(action==='exam')$('subjects').innerHTML=options(Object.keys(s.counts))
+ if(subject!=='全部')$('subjects').value=subject
+ form.querySelector('label').hidden=action==='quick'
+ $('low').parentElement.parentElement.hidden=test
+ form.elements.n.parentElement.hidden=test
+ form.elements.n.value=action==='start'?10:5
+ $('custom').innerHTML=action==='exam'?'<div class="row"><label>屆別<select name="year">'+options(editions)+'</select></label><label>倒數<select name="minutes"><option value="30">30 分鐘</option><option value="40">40 分鐘</option></select></label></div>':action==='keyword'?'<label>關鍵字<input name="word" required placeholder="例如：阿德勒"></label>':test?'<input type="hidden" name="year" value="114">':''
+ if(!test)$('custom').innerHTML+='<div class="row">'+(action==='start'?[10,20,40]:[5,10]).map(n=>`<button type="button" onclick="form.elements.n.value=${n}">${n} 題</button>`).join('')+'</div>'
+ if(test)$('hint').textContent=action==='quick'?'選答或倒數結束後立即批改。':'原卷 40 題，交卷後統一批改。時間到自動交卷，關閉頁面後仍會計時。'
+}
+async function send(data){
+ if(busy)return false
+ busy=true
+ try{s=await api(data);return true}
+ catch(e){$('error').textContent=e.message;return false}
+ finally{busy=false}
+}
+function star(k){return `<button onclick="toggleStar('${k}')">${s.stars.includes(k)?'★ 已收藏':'☆ 收藏'}</button>`}
+async function toggleStar(k){if(await send({action:'star',id:k}))render()}
+function aiButton(k){
+ return `<div class="ai"><button onclick="explain(this,'${k}')">✧ AI 生成${k.includes('-E')?'申論架構':'逐項解析'}</button><small>非官方 · 點擊後由 Codex 處理題目，可能使用帳號額度。</small><div aria-live="polite"></div></div>`
+}
+async function explain(btn,id){
+ const box=btn.parentElement.lastElementChild
+ btn.disabled=true
+ box.textContent='正在整理觀念與作答理由…'
+ try{
+ let res=await api({action:'generate',id})
+ while(res.wait&&box.isConnected){
+ await new Promise(resolve=>setTimeout(resolve,2400))
+ res=await api({action:'check',id})
+ }
+ if(!res.text&&res.error&&box.isConnected){
+ const polling=setInterval(async()=>{
+ if(!box.isConnected||!btn.isConnected){clearInterval(polling);return}
+ try{const cached=await api({action:'check',id});if(cached.text){clearInterval(polling);box.textContent=cached.text}}catch{clearInterval(polling)}
+ },5000)
+ setTimeout(()=>clearInterval(polling),300000)
+ }
+ box.textContent=res.text||res.error||'請稍後查看'
+ }catch(e){box.textContent=e.message}finally{btn.disabled=false}
+}
+function libraryPage(){
+ const generated=page==='generated',essay=page==='essay'
+ return `<section class="panel shelf"><div class="row space"><h2>${generated?'AI 練習題':essay?'申論專區':'考題搜尋'}</h2><button ${generated?'hidden':''} onclick="showLibrary(true)">★ 我的收藏</button></div>
+ <div class="filters"><select aria-label="科目" id="sub">${options(['全部',...Object.keys(s.counts)])}</select><select ${generated?'hidden':''} id="year" aria-label="屆別">${options(['全部屆別',...editions])}</select><input id="word" placeholder="搜尋題幹、學者、考點" aria-label="關鍵字"><button onclick="showLibrary(false)">搜尋</button></div>
+ <p class="muted">${generated?'以下為 AI 原創練習，非考選部原題。答案與解析僅供參考，不計入國考成績。':essay?'AI 整理考點與提示，非官方解答，也非作者提供的原稿。每題可屬多個主題，點選主題查看出題年度與原題。':'點選考點查看相關題目。可直接點選作答，或查看答案。先看答案、重做、練習中的題目都不另計分。'}</p><div id="list"></div></section>`
+}
+let favoriteOnly=false
+function showLibrary(stars=false,offset=0){
+ favoriteOnly=stars
+ const generated=page==='generated',essay=page==='essay',word=$('word').value.trim().toLowerCase()
+ const rows=(generated?aiItems:library).filter(r=>!!r.topics===essay&&(!stars||s.stars.includes(r.id))&&($('sub').value==='全部'||r.科目===$('sub').value)&&($('year').value==='全部屆別'||String(r.year)===$('year').value))
+ const map=new Map()
+ for(const r of rows){
+ const tags=essay?Object.keys(r.topics):['阿德勒','依附','焦慮','倫理','團體','衡鑑','認知','完形','敘事','精神分析','創傷','生涯','憂鬱','行為治療','同理','自我效能','壓力','動機','Rogers','Yalom'].filter(t=>r.題幹.includes(t))
+ for(const t of tags){if(!map.has(t))map.set(t,[]);map.get(t).push(r)}
+ }
+ const filtered=rows.filter(r=>(r.題幹+Object.values(r.選項).join(' ')+(r.title||'')+Object.keys(r.topics||{}).join(' ')).toLowerCase().includes(word))
+ $('list').innerHTML=`<div class="chips">${[...map].sort((a,b)=>b[1].length-a[1].length).map(([t,rs])=>`<button onclick="$('word').value='${t}';showLibrary(favoriteOnly)">${t} · ${rs.length}</button>`).join('')}</div>
+ <div class="row space"><b>${stars?'收藏 · ':''}${filtered.length} 題</b><small>${[...new Set(filtered.map(r=>r.year))].join('　')}</small></div>
+ ${filtered.slice(offset,offset+10).map(studyCard).join('')||'<p>沒有符合的題目。</p>'}
+ <div class="row space"><button ${!offset?'disabled':''} onclick="showLibrary(favoriteOnly,${offset-10});scrollTo(0,0)">上一頁</button><span>${filtered.length?offset+1:0}–${Math.min(offset+10,filtered.length)} ／ ${filtered.length}</span><button ${offset+10>=filtered.length?'disabled':''} onclick="showLibrary(favoriteOnly,${offset+10});scrollTo(0,0)">下一頁</button></div>`
+}
+function examView(){
+ const x=s.exam
+ if(!x)return reportView()
+ indexQ=Math.min(indexQ,x.questions.length-1)
+ const r=x.questions[indexQ],k=r.id
+ return `<section class="question panel"><div class="row space"><strong>${r.year} · ${r.科目}</strong><b id="clock"></b></div><p>第 ${indexQ+1}／${x.questions.length} 題 · 已答 ${Object.keys(x.choices).length} 題</p><h2>${esc(r.題幹)}</h2>${Object.entries(r.選項).map(([l,v])=>`<button class="option ${x.choices[k]===l?'picked':''}" onclick="mark({choice:'${l}'})"><b>${l}</b>${esc(v)}</button>`).join('')}
+ ${x.quick?'':`<div class="row space"><button onclick="jump(-1)" ${!indexQ?'disabled':''}>上一題</button>${['待答','不確定'].map(f=>`<button class="${x.flags[k]===f?'picked':''}" onclick="mark({flag:'${x.flags[k]===f?'':f}'})">${f}</button>`).join('')}<button class="primary" onclick="jump(1)">${indexQ===39?'交卷檢查':'下一題'}</button></div>
+ <div class="nums">${x.ids.map((id,i)=>`<button class="${x.flags[id]?'flagged':x.choices[id]?'picked':''} ${i===indexQ?'here':''}" onclick="indexQ=${i};render()">${i+1}</button>`).join('')}</div><button onclick="checkPaper()">檢查並交卷</button>`}</section>`
+}
+function jump(n){if(indexQ+n>=s.exam.ids.length)return checkPaper();indexQ+=n;render();scrollTo(0,0)}
+function checkPaper(){
+ const x=s.exam
+ $('summary').innerHTML=['未作答','待答','不確定'].map((f,i)=>'<p>'+f+'：'+(x.ids.map((k,j)=>(i?x.flags[k]===f:!x.choices[k])?j+1:null).filter(Boolean).join('、')||'無')+'</p>').join('')
+ $('confirmExam').showModal()
+}
+async function mark(data){
+ if(!s.exam||busy)return
+ if(await send({action:'mark',token:s.exam.token,id:s.exam.ids[indexQ],...data})){
+ if(!s.exam)go('report');else render()
+ }
+}
+async function finish(){
+ if(!s.exam||busy)return
+ if(await send({action:'submit',token:s.exam.token})){
+ $('confirmExam').close();go('report')
+ }
+}
+function tick(){
+ if(!s?.exam)return
+ const seconds=Math.max(0,Math.ceil(s.exam.end-Date.now()/1000))
+ if($('clock'))$('clock').textContent='剩餘 '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0')
+ if(!seconds&&!busy)finish()
+}
+setInterval(tick,500)
+function reportView(){
+ const list=s.report,h=list.filter(r=>r.ok).length
+ if(!list.length)return modes()
+ return `<section class="question panel"><h2>測驗結果 · ${h}／${list.length} 題得分</h2><p>${list[0].year} · ${list[0].科目} · 得分率 ${pct(h,list.length)} · 未作答 ${list.filter(r=>!r.choice).length} 題</p><small>依原卷給分規則計算，包含更正與送分題。未得分題目記入錯題本。</small>${list.map(r=>`<details><summary>${r.ok?'✓':'×'} 第 ${r.題號} 題　作答 ${r.choice||'未答'}　答案 ${esc(r.answer)}</summary><p>${esc(r.題幹)}</p>${Object.entries(r.選項).map(([l,v])=>'<div>'+l+'．'+esc(v)+'</div>').join('')}<small>${esc(r.來源.at(-1))}</small>${memoButton(r.id)}${aiButton(r.id)}</details>`).join('')}</section>`
+}
+
+let aiItems=[],journal={},book=new Map()
+const memoButton=k=>`<button class="memo" onclick="editor('${k}','note')">✎ 寫筆記</button>`
+const attemptButton=k=>`<button class="primary" onclick="openItem('${k}')">立即作答 →</button>`
+function activity(r){
+ const k=r.id
+ if(s.exam)return '<p>限時考進行中，交卷後可練習與查看答案。</p>'
+ if(r.topics)return `<div class="row"><button class="primary" onclick="editor('${k}','draft')">撰寫申論擬答</button>${memoButton(k)}</div><details><summary>看考點與參考架構</summary><p>原卷未附標準答案，以下為 AI 整理。</p>${Object.entries(r.topics).map(([t,v])=>'<h4>'+esc(t)+'</h4>'+esc(v)).join('')}${aiButton(k)}</details>`
+ return `<div class="answerpad" data-key="${k}">${Object.entries(r.選項).map(([c,v])=>`<button class="option" onclick="studyChoice(this,'${c}')"><b>${c}</b>${esc(v)}</button>`).join('')}
+ <div class="row"><button class="reveal" onclick="studyChoice(this,'')">查看答案</button>${memoButton(k)}</div><div class="outcome" aria-live="polite"></div></div>`
+}
+function studyCard(r){
+ return `<article class="entry"><div class="row space"><b>${r.year==='AI'?'AI 生成 · 非考古題':r.year} · ${esc(r.科目)} · 第 ${r.題號} 題</b>${r.year==='AI'?'':star(r.id)}</div><h3>${esc(r.title||'')}</h3><p>${esc(r.題幹)}</p>${activity(r)}<small>${esc(r.來源[0])}</small></article>`
+}
+async function studyChoice(btn,choice){
+ const area=btn.closest('.answerpad'),id=area.dataset.key
+ if(area.dataset.pending)return
+ area.dataset.pending='1'
+ const out=area.querySelector('.outcome')
+ try{
+ const a=await api({action:choice?'try':'reveal',id,choice})
+ const ai=id.startsWith('AI-')
+ area.querySelectorAll('.option').forEach(el=>{
+ const l=el.querySelector('b').textContent
+ el.disabled=!!choice
+ el.classList.toggle('correct',a.answer.includes(l)||a.answer.includes('一律')||a.answer.startsWith('除未'))
+ el.classList.toggle('incorrect',l===choice&&!a.ok)
+ })
+ area.querySelector('.reveal').hidden=true
+ out.innerHTML=`<div class="keybox"><strong>${choice?(a.ok?'答對了！':'再想想看，你選了 '+choice+'。'):''}${ai?'AI 參考答案':'考選部答案'}　${esc(a.answer)}</strong>
+ <div>${a.counted?'已計入累計成績':ai?'AI 練習獨立於國考成績。':choice?'這次試答不重複計分。':'看過答案後仍可試答，本次不計分。'}</div>
+ <small>${esc(a.source)}</small>${a.reason||a.text?'<h4>AI 生成解析 · 非官方</h4><div class="bodytext">'+esc(a.reason||a.text)+'</div>':aiButton(id)}
+ ${choice?'<button onclick="resetEntry(this)">再練一次</button>':''}</div>`
+ if(a.counted)s=await api()
+ }catch(e){out.textContent=e.message}finally{delete area.dataset.pending}
+}
+function resetEntry(btn){
+ const a=btn.closest('.answerpad')
+ a.outerHTML=activity(book.get(a.dataset.key))
+}
+function openItem(k){
+ const r=book.get(k)
+ if(!r)return
+ $('oneBody').innerHTML=studyCard(r)
+ if(!$('one').open)$('one').showModal()
+ $('one').scrollTop=0
+}
+let targetKey,fieldName,initialText
+$('writer').oncancel=e=>{if($('writing').value!==initialText&&!confirm('放棄尚未儲存的內容？'))e.preventDefault()}
+async function editor(k,kind){
+ try{
+ const item=await api({action:'journal',id:k})
+ const r=book.get(k)||s.current
+ if(!r)return
+ targetKey=k;fieldName=kind;initialText=item[kind]||''
+ $('editTitle').textContent=kind==='note'?'我的筆記':'申論擬答'
+ $('editQuestion').textContent=r.題幹
+ $('writing').value=initialText
+ $('saveMsg').textContent='僅存於這台裝置。'
+ $('removeNote').hidden=!initialText
+ $('writer').showModal()
+ $('writing').focus()
+ }catch(e){alert(e.message)}
+}
+async function storeWriting(remove=false){
+ if(remove&&!confirm('要刪除這份內容嗎？'))return
+ const value=remove?'':$('writing').value
+ if(!remove&&!value.trim()){$('saveMsg').textContent='請先輸入文字。';return}
+ try{
+ await api({action:'write',id:targetKey,kind:fieldName,value,before:initialText})
+ $('writer').close()
+ if(page==='notes')await readNotes()
+ }catch(e){$('saveMsg').textContent=e.message}
+}
+function notePage(){
+ return `<section class="panel shelf"><div class="row space"><h2>筆記專區</h2><button onclick="exportNotes()">匯出文字檔 ↓</button></div>
+ <div class="filters"><select aria-label="筆記科目" id="filterSub">${options(['全部',...Object.keys(s.counts)])}</select><select id="filterType" aria-label="類型">${options(['所有紀錄','筆記','申論擬答'])}</select><input type="search" id="filterNote" placeholder="搜尋筆記、題號或題幹" aria-label="搜尋筆記"></div><div id="notesList"></div></section>`
+}
+async function readNotes(){
+ const res=await fetch('journal',{cache:'no-store'})
+ journal=await res.json()
+ if(page!=='notes')return
+ for(const el of ['filterSub','filterType','filterNote'])$(el).oninput=drawNotes
+ drawNotes()
+}
+function drawNotes(){
+ const word=$('filterNote').value.trim().toLowerCase()
+ const rows=[]
+ for(const [k,obj] of Object.entries(journal).reverse()){
+ const r=book.get(k)
+ if(!r||($('filterSub').value!=='全部'&&$('filterSub').value!==r.科目))continue
+ for(const [kind,v] of Object.entries(obj)){
+ const label=kind==='note'?'筆記':'申論擬答'
+ if($('filterType').value!=='所有紀錄'&&$('filterType').value!==label)continue
+ if(!(v+k+r.題幹+r.科目).toLowerCase().includes(word))continue
+ rows.push(`<article class="entry"><b>${label} · ${esc(k)}</b><details><summary>展開原題</summary>${esc(r.題幹)}</details><p class="bodytext">${esc(v)}</p><div class="row"><button onclick="editor('${k}','${kind}')">編輯</button><button onclick="openItem('${k}')">回到題目 →</button></div></article>`)
+ }
+ }
+ $('notesList').innerHTML='<p>'+rows.length+' 則紀錄</p>'+(rows.join('')||'<p>尚無符合的紀錄。在題目下方點「寫筆記」就能開始。</p>')
+}
+function exportNotes(){
+ const all=Object.entries(journal).map(([k,v])=>[k,book.get(k)?.題幹,v.note&&'筆記：'+v.note,v.draft&&'擬答：'+v.draft].filter(Boolean).join('\n')).join('\n\n')
+ if(!all)return alert('目前沒有筆記')
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([all],{type:'text/plain;charset=utf-8'}))
+ a.download='心理師國考筆記.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+
+Promise.all(['library','practice'].map(async url=>(await fetch(url)).json())).then(([rows,extras])=>{
+ library=rows;aiItems=extras;book=new Map([...rows,...extras].map(r=>[r.id,r]))
+ if(['essay','search','generated','notes'].includes(page))render()
+}).catch(()=>{$('error').textContent='題庫未能載入，請重新開啟計分板。'})
+refresh();setInterval(refresh,4000)
+</script></html>
