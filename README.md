@@ -8,10 +8,17 @@
 
 ## 第一次使用
 
-建議使用 Mac、Codex 和 Python 3.10 以上。下載免登入 GitHub。Windows 原生環境尚未支援。
+只想查題或在手機上練習，點上方的國考網站即可。要使用這份 Skill，請準備 Codex 與 Python 3.10 以上。下載免登入 GitHub。
+
+- **Mac**：已在 macOS 測試。
+- **Linux**：可依下方方式試用，尚未實機驗證。
+- **Windows**：這一版的計分板用到 Unix 的 `fcntl` 檔案鎖，原生 Windows Python 無法直接執行。已有 WSL 的人可在同一個 Linux 環境安裝 Codex 和 Python 試用，尚未實機驗證。
 
 1. [下載本版 ZIP](https://github.com/linlipsy2026/linli-CLtests-public/releases/download/v0.1.0-beta.4/linli-CLtests-v0.1.0-beta.4.zip)，或到[版本頁](https://github.com/linlipsy2026/linli-CLtests-public/releases)選擇版本。解壓縮後找到含有 `SKILL.md` 的資料夾。
-2. 確認資料夾名稱為 `linli-CLtests`。在 Finder 按 `⌘ Shift G`，輸入 `~/.codex/skills/`，把資料夾放進去。若已有同名資料夾，請先看下方更新方式。
+2. 確認含有 `SKILL.md` 的資料夾名稱為 `linli-CLtests`，放到個人技能目錄 `~/.agents/skills/`。若已裝在 `~/.codex/skills/`，請沿用原位置，避免重複安裝。已有同名資料夾請先看下方更新方式。
+   - Mac：在 Finder 按 `Command + Shift + G`，輸入上方路徑。
+   - Linux：在檔案管理員按 `Ctrl + L`，輸入上方路徑。
+   - 若目錄還不存在，可先在終端機執行 `mkdir -p ~/.agents/skills`。
 3. 開啟 Codex 新對話，輸入「用 $linli-CLtests 開啟計分板」。若技能清單尚未更新，請重啟 Codex。
 
 也可以在解壓縮的資料夾執行 `python3 dashboard.py`，用瀏覽器開啟終端機顯示的本機網址。使用期間請保持終端機開啟，結束時按 Control+C。
