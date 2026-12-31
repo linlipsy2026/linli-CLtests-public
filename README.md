@@ -6,22 +6,46 @@
 
 想直接用瀏覽器複習？[開啟林俐的國考網站](https://linliforcounselingexamination.netlify.app/)。網站與本機 Skill 各自保存進度。
 
-## 第一次使用
+## 第一次使用｜複製到 Codex
 
-只想查題或在手機上練習，點上方的國考網站即可。要使用這份 Skill，請準備 Codex 與 Python 3.10 以上。下載免登入 GitHub。
+開啟電腦上的 **Codex**，新增一個對話。點下方文字框右上角的複製圖示，將整段文字（含網址）貼到對話框，按送出。若 Codex 詢問是否允許下載或寫入技能資料夾，確認來源是本頁再允許。
 
-- **Mac**：已在 macOS 測試。
-- **Linux**：可依下方方式試用，尚未實機驗證。
-- **Windows**：這一版的計分板用到 Unix 的 `fcntl` 檔案鎖，原生 Windows Python 無法直接執行。已有 WSL 的人可在同一個 Linux 環境安裝 Codex 和 Python 試用，尚未實機驗證。
+```text
+請從這個網址安裝 linli-CLtests 到我的個人 Codex 技能，先檢查相容性，裝好後開啟計分板。若已安裝，請保留原有資料直接開啟。
+https://github.com/linlipsy2026/linli-CLtests-public
+```
 
-1. [下載本版 ZIP](https://github.com/linlipsy2026/linli-CLtests-public/releases/download/v0.1.0-beta.4/linli-CLtests-v0.1.0-beta.4.zip)，或到[版本頁](https://github.com/linlipsy2026/linli-CLtests-public/releases)選擇版本。解壓縮後找到含有 `SKILL.md` 的資料夾。
-2. 確認含有 `SKILL.md` 的資料夾名稱為 `linli-CLtests`，放到個人技能目錄 `~/.agents/skills/`。若已裝在 `~/.codex/skills/`，請沿用原位置，避免重複安裝。已有同名資料夾請先看下方更新方式。
-   - Mac：在 Finder 按 `Command + Shift + G`，輸入上方路徑。
-   - Linux：在檔案管理員按 `Ctrl + L`，輸入上方路徑。
-   - 若目錄還不存在，可先在終端機執行 `mkdir -p ~/.agents/skills`。
-3. 開啟 Codex 新對話，輸入「用 $linli-CLtests 開啟計分板」。若技能清單尚未更新，請重啟 Codex。
+看到「學習計分板」就可以選科練習。若 Codex 提示需重啟，請重新開啟 Codex，再輸入下方這句。
 
-也可以在解壓縮的資料夾執行 `python3 dashboard.py`，用瀏覽器開啟終端機顯示的本機網址。使用期間請保持終端機開啟，結束時按 Control+C。
+### 以後要練習
+
+```text
+用 $linli-CLtests 開啟計分板
+```
+
+### 有新版怎麼辦？
+
+先交卷、儲存筆記，接著把這段貼進 Codex。每次都用同一個網址，不需要自己找版本號。這個版本需要手動提出更新要求。
+
+```text
+請從這個網址檢查 linli-CLtests 有沒有新版。有的話，先在本機備份，保留進度、錯題、收藏、筆記和申論擬答，更新後開啟計分板並核對紀錄。
+https://github.com/linlipsy2026/linli-CLtests-public
+```
+
+確認計分板的累計題數和筆記都還在，再繼續練習。若看到「已安裝」或「資料夾已存在」，請用上方更新句，先保留舊資料夾。
+
+**使用環境**：已在 Mac 測試，計分板需 Python 3.10 以上。Linux 和 Windows 的 WSL 尚未實測。Windows 原生 Python 缺少本版所需的 Unix 檔案鎖 `fcntl`。請用能操作本機檔案的 Codex。一般 ChatGPT 對話框無法直接安裝到這台電腦。
+
+<details>
+<summary>給協助安裝與更新的 Codex：檢查與備份步驟</summary>
+
+- 來源只用本頁公開儲存庫的 main 分支。Skill 在根目錄，安裝名稱為 `linli-CLtests`。確認 Python 3.10 以上能匯入 `fcntl`。先檢查 `~/.agents/skills/linli-CLtests`、`~/.codex/skills/linli-CLtests` 與自訂 CODEX_HOME 下的技能目錄，避免重複安裝。若有多份，先確認使用中的那一份。
+- 新裝可用 Codex 的 skill-installer，參數為 `--repo linlipsy2026/linli-CLtests-public --path . --name linli-CLtests`。若下載失敗，可改用 Git 方式取得同一公開來源。先核對 SKILL.md 及程式，再啟動。
+- 更新前比對版本與發布檔案內容。若相同就直接開啟。遇未儲存的修改、進行中的考試或本機自行修改的程式，先請使用者處理。停止該份計分板服務後，將舊目錄完整備份在私人位置，放在技能搜尋路徑和 Git 儲存庫以外。備份失敗就停止。
+- 在暫存目錄檢查新版，保留原安裝路徑及原本的個人檔案。只替換發布檔案，不直接清空舊目錄。從舊私人庫安裝的版本請用乾淨的公開版檔案更新，在備份中保留舊 Git 歷史，不合併或上傳私人庫。若為乾淨的公開版 Git 工作樹可用 fast-forward 更新。
+- 依下方個人檔案清單在本機比對更新前後的檔案，不將內容送出。確認 `python3 quiz.py stats` 與本機儀表板可用，回報版本、備份位置及核對結果。若驗證失敗，保留備份並還原。僅重啟題庫服務，必要時提示使用者自行重啟 Codex。
+
+</details>
 
 每段新對話第一次啟用 Skill，Codex 會先顯示林俐的歡迎詞與回饋信箱。首次開啟時會顯示歡迎視窗。點「選科練習」可以選第一科，或按「先看計分板」自行探索。以後點「使用說明」即可重看。
 
@@ -37,16 +61,13 @@
 
 計分板只在本機執行。同一份安裝共用一組學習紀錄。點選 AI 生成解析時，程式會嘗試用已登入的 Codex CLI 處理該題，可能使用帳號額度。背景服務無法使用時，請回到 Codex 對話輸入「解析」並附上畫面中的題目 ID。AI 內容可能有錯，請以原卷及正式更正公告核對。
 
-## 更新並保留進度
+## 更新時會保留哪些資料？
 
-1. 先交卷、儲存筆記，關閉計分板服務。把舊版資料夾複製到私人備份位置。
-2. 用新版檔案更新原資料夾，保留下列檔案。若直接換成新版資料夾，請從舊版複製下列現有檔案到新版，再啟動。
-   - `progress.json` 保存作答、進度、錯題與收藏。
-   - `journal.json` 保存筆記與申論擬答。
-   - `explanations.json` 保存本機解析，`request.json` 保存最近的解析請求。
-3. 重新啟用 Skill，確認計分板和筆記。若資料有異常，先關閉服務並保留備份。
+- `progress.json` 保存作答、進度、錯題與收藏。
+- `journal.json` 保存筆記與申論擬答。
+- `explanations.json` 保存本機解析，`request.json` 保存最近的解析請求。
 
-使用 Git 安裝者可在關閉服務並備份後，於安裝目錄執行 `git pull --ff-only`。個人檔案已加入忽略清單，請勿上傳含學習紀錄的整個安裝目錄。
+如果更新後紀錄看起來不對，請先暫停作答，告訴 Codex「請找到剛剛的備份，先比對資料夾位置和紀錄筆數，再告訴我怎麼還原」。請勿把個人資料夾或備份傳到 GitHub。
 
 ## 錯題回報與持續更新
 
